@@ -1,0 +1,8 @@
+{
+  "appId": "com.mathrush.app",
+  "appName": "MATH RUSH",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0A0014"
+  }
+}

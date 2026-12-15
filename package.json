@@ -1,0 +1,16 @@
+{
+  "name": "math-rush",
+  "version": "1.0.0",
+  "description": "MATH RUSH - Game Aritmatika Cepat 10x (Web & Android APK)",
+  "private": true,
+  "scripts": {
+    "prepare-web": "node -e \"const fs=require('fs'),p=require('path');fs.mkdirSync('www/icons',{recursive:true});for(const f of ['index.html','manifest.json','sw.js'])fs.copyFileSync(f,p.join('www',f));fs.cpSync('icons','www/icons',{recursive:true});\""
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
